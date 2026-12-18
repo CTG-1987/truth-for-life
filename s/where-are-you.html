@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Searchable index of Truth For Life messages by Alistair Begg and guest speakers, linking back to truthforlife.org.">
+<link rel="canonical" href="https://reformedsermonarchive.org/truth-for-life/s/where-are-you.html">
+<title>“Where Are You?” — Truth For Life Sermon Archive</title>
+<style>*{box-sizing:border-box}
+:root{--bg:#f8f6f2;--card:#fffefc;--ink:#2a2420;--muted:#6a6058;--line:#e6ddd2;--accent:#7a4a22;--accent2:#a8652f;--soft:#f4e6da;--link:#74411c}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d08a4a;outline-offset:2px}
+header.site{background:linear-gradient(135deg,#2f3b4a,#5b4a3a 60%,#8a6238);color:#fff7ef;padding:24px 20px 20px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+header.site .wrap{padding:0}
+.eyebrow{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin:0 0 6px}
+header.site h1{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-weight:600;font-size:clamp(1.5rem,3.2vw,2.2rem);margin:0 0 8px;line-height:1.2}
+header.site a{color:#fff7ef}
+.stats{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.95rem}
+.credit{font-size:.86rem;margin:10px 0 0;opacity:.95}
+nav.top{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px}
+nav.top a{font-weight:600;display:inline-flex;align-items:center;min-height:40px}
+main{padding:20px 0 36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 2px rgba(60,40,20,.06)}
+.controls{padding:14px 16px;display:grid;grid-template-columns:minmax(220px,2.2fr) repeat(3,minmax(140px,1fr));gap:12px;align-items:end}
+.controls .row2{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font-size:.8rem;color:var(--muted);font-weight:600}
+input[type=search],select{width:100%;font:inherit;padding:9px 11px;border:1px solid #d9cbbd;border-radius:8px;background:#fff;color:var(--ink)}
+.check{display:flex;align-items:center;gap:8px;font-size:.92rem;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--accent)}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;padding:9px 14px}
+button.secondary{background:#fff;color:var(--accent)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin:14px 2px 8px;font-size:.92rem;color:var(--muted)}
+.tablewrap{overflow-x:auto;border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:.94rem}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:var(--soft);color:#4a3422;font-size:.85rem}
+tbody tr:hover{background:#fbf4ec}
+td.t a{font-weight:600;text-decoration:none}
+.small{color:var(--muted);font-size:.85rem}
+mark{background:#ffe8a3;color:inherit;padding:0 1px;border-radius:2px}
+.ex{font-size:.86rem;color:#4d443c;margin-top:3px}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:1px 8px;margin:1px 3px 1px 0;background:#fff;color:#4d443c;white-space:nowrap}
+.tag.tx{background:#e3f0e4;border-color:#bcd8c0;color:#2f6b3a}
+.pager{display:flex;gap:8px;justify-content:center;align-items:center;margin:16px 0}
+.note{font-size:.88rem;color:var(--muted)}
+footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padding:18px 0 30px;margin-top:10px}
+footer.site .wrap{display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center}
+@media(max-width:820px){.controls{grid-template-columns:1fr 1fr}.controls .search{grid-column:1/-1}}
+main.s{max-width:780px;margin:0 auto;padding:16px 18px 30px}
+main.s h1{font-family:Georgia,"Iowan Old Style",Palatino,serif;font-weight:600;font-size:1.6rem;line-height:1.25;margin:.2em 0 .3em;overflow-wrap:anywhere}
+.meta{color:var(--muted);margin:.15em 0}
+.kv{margin:.25em 0}.kv b{color:var(--ink)}
+.chips a,.chips span{display:inline-block;margin:0 6px 6px 0;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:.88rem}
+.src{display:inline-block;margin:10px 8px 6px 0;padding:10px 18px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+.src.alt{background:var(--card);color:var(--accent);border:1px solid var(--accent)}
+.desc{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:8px;padding:10px 14px;margin:14px 0}
+.desc .lbl{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px}
+.creditbox{font-size:.88rem;color:var(--muted);background:#fbf4ec;border:1px dashed #d9cbbd;border-radius:8px;padding:8px 12px;margin:12px 0}
+.tx{margin-top:18px}
+.tx h2{font-family:Georgia,serif;font-size:1.25rem;margin:0 0 6px}
+.txbody{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 18px 12px;font-family:Georgia,"Iowan Old Style",Palatino,serif;font-size:1.05rem;line-height:1.7;overflow-wrap:anywhere}
+.txbody blockquote{margin:.8em 1.2em;color:#3d352e}
+.txbody hr{border:0;border-top:1px solid var(--line);margin:1.2em 0}
+.txbody h2,.txbody h6{font-family:inherit}
+.notx{color:var(--muted);font-style:italic}
+.pn{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.pn a{flex:1 1 220px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
+.pn small{display:block;color:var(--muted)}
+</style>
+</head>
+<body data-pagefind-filter="kind:sermon">
+<header class="site"><div class="wrap">
+<p class="eyebrow">Independent sermon index · Source: Truth For Life</p>
+<h1><a href="../" style="text-decoration:none">Truth For Life Sermon Archive</a></h1>
+<p class="credit">Messages by Alistair Begg and guest speakers, from Truth For Life</p>
+
+<p class="credit">Copyright Truth For Life. Used with Permission. www.truthforlife.org. · <a href="https://www.truthforlife.org/">www.truthforlife.org</a></p>
+<nav class="top" aria-label="Browse"><a href="../">Search</a><a href="../scripture.html">Scripture</a><a href="../series.html">Series</a><a href="../topics.html">Topics</a><a href="../years.html">Years</a><a href="../types.html">Types</a><a href="../speakers.html">Speakers</a></nav>
+</div></header>
+<main class="s">
+<article>
+<span data-pagefind-filter="book:Genesis" hidden></span><span data-pagefind-filter="series:Encore 2023" hidden></span><span data-pagefind-filter="series:Seven Questions God Asks" hidden></span><span data-pagefind-filter="topic:Character of God" hidden></span><span data-pagefind-filter="topic:Effects of Sin" hidden></span><span data-pagefind-filter="year:2005" hidden></span><span data-pagefind-filter="transcript:Yes" hidden></span><span data-pagefind-filter="type:Sermon" hidden></span><span data-pagefind-filter="speaker:Alistair Begg" hidden></span><span data-pagefind-filter="person:Alistair Begg" hidden></span><span data-pagefind-meta="title:“Where Are You?”" hidden></span><span data-pagefind-meta="slug:where-are-you" hidden></span>
+<p class="note" style="margin:0"><a href="../">&larr; Back to search</a></p>
+<h1 data-pagefind-meta="heading">“Where Are You?”</h1>
+<p class="meta">Sept. 25, 2005 · by Alistair Begg</p><p class="kv"><b>Scripture:</b> Genesis 3:9</p><p class="kv"><b>Series:</b> <a href="../?series=Encore%202023">Encore 2023</a> · <a href="../?series=Seven%20Questions%20God%20Asks">Seven Questions God Asks</a></p><p class="meta">Duration 25:36 · Type: Sermon · Truth For Life ID 2467</p>
+<p class="chips" aria-label="Topics"><a href="../?topic=Character%20of%20God">Character of God</a><a href="../?topic=Effects%20of%20Sin">Effects of Sin</a></p>
+<p><a class="src" href="https://www.truthforlife.org/resources/sermon/where-are-you/" rel="noopener">Listen / watch on Truth For Life &rarr;</a><a class="src alt" href="https://www.truthforlife.org/resources/sermon/where-are-you/video/" rel="noopener">Video on Truth For Life</a></p>
+<div class="desc" data-pagefind-body><p class="lbl" data-pagefind-ignore>Truth For Life description</p><div>Is God hiding from us, or are we hiding from God? We often believe we are the ones looking for signs of God’s presence. From God’s first question to Adam and Eve after their rebellion, though, we learn that He is actually the one who seeks us out. Alistair Begg explains that God’s question “Where are you?” shows a Father who reveals Himself, desiring to be in relationship with us. We may try to flee God’s presence, but He will never hide from His people.</div></div>
+<div class="creditbox">Copyright Truth For Life. Used with Permission. www.truthforlife.org. Original: <a href="https://www.truthforlife.org/resources/sermon/where-are-you/" rel="noopener">https://www.truthforlife.org/resources/sermon/where-are-you/</a> · <a href="https://www.truthforlife.org/" rel="noopener">www.truthforlife.org</a></div>
+<span data-pagefind-body hidden>“Where Are You?” Genesis 3:9 Encore 2023 Seven Questions God Asks Character of God Effects of Sin Alistair Begg Sept. 25, 2005 Sermon</span>
+<section class="tx" data-pagefind-body><h2>Transcript</h2><p class="note">Official transcript as published by Truth For Life, reproduced verbatim and unedited.</p><div class="txbody">
+<p>We have seven questions which will be the focus of each Sunday evening, the first of which comes tonight in Genesis chapter 3, as, incidentally, does next Sunday’s, if I remember correctly. And so, if you would like to take a Bible, you’ll find it in the pew around you there, and you don’t hardly need to go into it but a few pages, and you’ll come to Genesis chapter 3. I’m going to do what we did down at the university, and that is read only the immediate verses that relate to the question, which means that we’re reading the very brief section that begins at the eighth verse.</p>
+<p>“Then the man and his wife heard the sound of the Lord God as he was walking in the garden in the cool of the day, and they hid from the Lord God among the trees of the garden. But the Lord God called to the man, ‘Where are you?’</p>
+<p>“He answered, ‘I heard you in the garden, and I was afraid because I was naked; so I hid.’”</p>
+<p>As a result of some extensive research—namely, that I checked with my colleagues in the office—I’m able to report that while climbing trees is no longer in vogue, hide-and-seek as a children’s game is apparently holding its own, and this despite the growing impact of the microchip on the things that children love to do. And it is an interesting feature of life that no matter where we’ve gone in the world—and I think you would be able to concur with this—crossing racial and language and geographical boundaries, you don’t have to look too hard to discover that children, it would seem, everywhere play with one another at hide-and-seek. Which made me ask the question, “Who started hide-and-seek?” And I concluded this week in my studies that it must’ve started right here in Genesis chapter 3—that what we have here is the original hide-and-seek. Of course, this one is not a game; in fact, as we’re going to see, this one is deadly serious.</p>
+<p>The context—at least, the wide context—in which our question comes this evening, here in these opening chapters of Genesis, is a context which makes a statement concerning how our world is tonight. In fact, it makes a unique statement, giving an account of why it is that the world is as it is. Indeed, if you have searched and researched, you will be hard-pressed to find in all of ancient literature any other piece of writing which gives an explanation for the origin of sin and misery in the world. And whether a person <i>accepts</i> this explanation or not, one has to be honest enough to recognize that an explanation is offered.</p>
+<p>Usually, when you come to the early chapters of Genesis, if you’re in discussion with people at all, then questions of biology or astronomy or cosmogony become the focus of the conversation that ensues. And it would be a strange group tonight if there weren’t those kind of questions in your mind. But what I’m going ask you to do is to set them aside, at least for now. Not because they’re illegitimate—they <i>are</i> legitimate—but they may prove, actually, to be a diversion from putting ourselves in the position where we are responding to the question that <i>God</i> is asking rather than that we are the ones asking the question.</p>
+<p>And the question that is being asked is very straightforward; it’s just three words: God said to the man, “Where are you?” “Where are you?”</p>
+<p>Now, the general context is the statements of origin, and the specific context—and if you have a Bible open, you’ll be able to verify this just by looking over the verses before you—the immediate context is of disobedience, it’s of a cover-up, it’s of hiding, and it’s of excuses. Let me just say those words again. They’re words with which all of us are familiar: disobedience, cover-up, hiding, excusing ourselves. I’d be surprised if any one of us has not employed at least one of those mechanisms in the week that is past. And what we discover is that the central character here—namely, Adam—who has been made <i>by</i> God and made <i>for</i> God, is actually running away <i>from</i> God. And that in itself is not unique either, because shrinking from God is something in which each of us share. Adam here in Genesis 3 is blazing a trail away from God. He’s attempting to solve the story of life, to give an explanation to reality, while at the same time turning his back on the God who has made him, leaving God completely out of the picture. And in that respect, he’s not unusual, he’s not dissimilar to many people in Cleveland this evening, and perhaps even some who are here. You may have come tonight, and you have made your journey through life to this point in life, seeking to explain life, to make significance out of life, while all the time running on the road away from God.</p>
+<p>Now, his plan, as we discover, proves to be as futile as it is foolish. And despite the fact that it is foolish and futile, the road is crowded with people. Oh, they’re not all there in Genesis 3, but very quickly the company grows. When Paul writes about the company, he speaks in these rather remarkable terms in Romans chapter 1: he says, “The wrath of God is being revealed from heaven against all the godlessness and wickedness of men who suppress the truth by their wickedness.”<a href="#[1]">[1]</a> It’s not simply that they don’t <i>understand</i> the truth; it is that they “<i>suppress</i> the truth.” “What may be known about God is plain to them, because God has made it plain to them.”<a href="#[2]">[2]</a> Now, what Paul is referencing here is, essentially, the creation narratives, and he’s saying God established the universe; he made the world; he put man, he put woman, in that world; and very quickly, they began to run from him. And tonight I say to you again that men and women are running down that very crowded street.</p>
+<p>Now, to make that kind of decision is not inconsequential; in fact, the Bible makes it clear that the consequences are significant. And if you read this for your homework—and I hope some of you will—you will discover that man quickly becomes dislocated: dislocated from his environment, dislocated from himself, dislocated from his spouse, and, as it turns out, dislocated from his children.  Thus posing the question for any thoughtful person: How is it ever possible that somebody could be put in a position of such pristine beauty and such wonderful opportunity and make a hash of it so quickly and so detrimentally? That’s really the question that’s on many people’s minds as they try and come to terms with the circumstances in which we are living.</p>
+<p> Which war was it that was going to be the war that ended all wars? Was it the First World War? I think maybe the Second World War. Did it? No. Those of you who read the <i>New York Times</i> will have read, I think, David Brooks’s column—I didn’t, but it was sent to me very helpfully by one of my fellow <i>New York Times</i> readers—his column of September 4, in which he was reflecting on the impact of Hurricane Katrina and making these observations. And this is what he wrote: “The scrapbook of history accords but a few pages to each decade, and it is already clear that the pages devoted to this one will be grisly. There will be pictures of bodies falling from the twin towers, beheaded kidnapping victims in Iraq and corpses still floating in the waterways of New Orleans five days after the disaster that caused them.”<a href="#[3]">[3]</a> He then goes on to observe, “It’s already clear that this will be known as the grueling decade. … [We] have had to acknowledge dark realities that it is not in our nature to readily acknowledge.” And then he lists them as follows: one, “the thin veneer of civilization”—you saw the anarchic behavior, post-Katrina, that caused people to say, “Is our civilization as tenuous as this?”; secondly, “the elemental violence in human nature”; thirdly, “the lurking ferocity of the environment”; fourthly, “the limitations on what we can plan and know”; fifthly, “the cumbersome [reaction] of [bureaucracy]”; and sixthly, “the uncertain progress good makes over evil.”<a href="#[4]">[4]</a></p>
+<p>Now, any thinking person with their newspaper before them and with life before them in the mirror is forced somehow or another to try and make sense of this. Why are things the way they are? And simultaneously, man by nature says, “Whatever the explanation may be, I am not buying any explanation that has to do with a creator God, with man turning his back on God, with the consequences that emerge from that.” And so he or she steps out on the road of life to try and make sense of reality absent the existence of a God to whom they are accountable. And what Genesis 3 is saying, essentially, is this: that the moral and spiritual pileup, the wreck on the freeway of twenty-first-century society, is directly tied to the response of Adam to all that God had provided for him in the pristine beauty of these original days. </p>
+<p>Now, with that as the context in which this question is set, let me observe three things concerning the question—and I’m going to take just a moment on each of them, you may be assured.</p>
+<h2>An Unusual Question</h2>
+<h6><i>We</i> are the ones who are hiding from God, and <i>God</i> is the one who comes asking of us the question, ‘Where are you?’</h6>
+<p>Although I think in the card we called it “a grieved question,” I want to suggest to you that this is, first of all, an unusual question—unusual in this respect, first of all: that it turns on its head the common notion, which is that man is looking for God, and God is hiding from man; that somehow or another, God has taken the telephone off the hook, if he exists; he is not returning calls, he cannot be reached; that he is hiding somewhere in the universe, and there must be a mechanism whereby we can go and discover him. What the Bible is actually saying here is the total reverse of that: that <i>we</i> are the ones who are hiding from God, and <i>God</i> is the one who comes asking of us the question, “Where are you?” </p>
+<p>It’s unusual, secondarily, insomuch as God is not in need of information, so why is he asking a question? If God knows everything, why is he asking where Adam is? Well, in one sense, it is rhetorical. But as we’ll see in a moment, it is more than that. When God asks questions in the Bible, it’s usually in order to provide information to those he is addressing—so that in actual fact, by posing this question, he’s asking Adam and Eve to face up to where they really are. “Where are you?” He wants Adam to discover where he is.</p>
+<p>And thirdly, it’s unusual inasmuch as it has more than a geographical or a physical dimension to it. It’s a bit like when you meet somebody these days, and they say to you, “Where are you in your head?”—which I always thought as a very interesting question. “Where are you in your head?” In other words, “What’s going on in there behind your eyes? Where are you, really?”</p>
+<p>“Well, I’m here.”</p>
+<p>“Yes, I know you’re physically here, I know you’re geographically there, but where are you? Where are you at?”—or whatever it might be.</p>
+<p>That’s what God is really saying: “Now, where are you at, Adam? Where are you at? Face up to where you’re at. This is where you were; look at where you are. Where are you, Adam?” It’s an unusual question.</p>
+<h2>A Kind Question</h2>
+<p>Secondly, it’s a kind question; in fact, the fact that it’s a question is ipso facto kind. God didn’t need to ask a question. God could’ve reacted in many different ways. If he’d reacted strictly in justice, he could’ve brought about the sentence of death that he had promised instantaneously, immediately, and wrapped the whole thing up for them. But he comes with a question, to draw them out rather than to drive them out. He appears in the garden not with a stick to chastise nor with a prod to poke, but he comes into the garden, and it is his voice which pierces their hidden territory. </p>
+<p>So it is a very kind question, isn’t it? That he comes by means of his voice. And what we have here is actually the very first indication of God’s grace after men and women have turned their backs on him. What’s the very first thing God is going to do after he’s given them clear instructions, “Do this, do this, do this, do this, do this, and have a lovely time, but don’t do that,” and they do that. We’re all ears; what is he going to say now? And he comes with a question. “’Scuse me, where are you?” How kind!</p>
+<h6>God does not give to men and women what they justly deserve but, on the basis of his immense kindness, grants to men and women what we don’t deserve.</h6>
+<p>That’s what the Bible calls grace: where God does not give to men and women what they justly deserve but, on the basis of his immense kindness, grants to men and women what we don’t deserve —and no more so when, in the incarnation, he comes in the person of his Son, the Lord Jesus Christ, and he is the Word made flesh.<a href="#[5]">[5]</a> People marveled at the words that he spoke; he spoke with kindness and straightforwardness, tenderness and care. It’s surely striking, is it not, that when God steps down into time, that he comes to speak, and in speaking, not to condemn but to convince and to draw?</p>
+<p>The religious authorities of Jesus’ day hated the fact that he did this. They didn’t like the fact that he was there as a shepherd, that he was seeking to save lost people. They would have been far happier if he came just to establish a religious club and put a lot of people in it that were just like them, that knew a lot of things in their heads but they were never changed by them.  They didn’t like the fact that he was very happy to go to the promiscuous and call them, that he was happy to go to the dregs of society and reach them, that he was happy to go to the tax collectors and the thieves and the folks who were disreputable and speak to them, call out to them.</p>
+<p>Now, if you’re thinking, you must have reached this question, haven’t you? What is there in Adam to compel God to go looking for him? And you have your answer, don’t you? Nothing. Nothing! So why does he do it? Because of the kind of God he is.  It is his kindness which draws men and women to turn their backs on sin and to turn to him in repentance. God operates according to his own good pleasure. His approach to men and women is the approach of love. And he comes announcing his intention to save.</p>
+<h2>A Personal Question</h2>
+<p>Well, we must finish, because I said I would speak for fifteen minutes; now I’m already at fifteen and a quarter. It is not only an unusual question and a kind question, but it is a personal question. And it is in that sense an unavoidable question, not only by Adam, to whom it is addressed, but to each of us as individuals,<strong> </strong>because the Bible speaks to us asking the same question: Where are you?</p>
+<p>Now, if you do your homework and read this chapter—in fact, if you read chapters 1, 2 and 3—you may see yourself in Adam’s evasive response. “Where are you?” His answer, “I heard you in the garden, and I was afraid because I was naked; so I hid.” God might have said, “Just answer the question, Adam.” And then immediately he begins to pass the buck: “The woman you put here with me, she got into some business with the fruit, she gave it to me.<a href="#[6]">[6]</a> I did it, but it’s not me, it’s her; in fact, it’s not her, it’s you. You’re the one that gave me the woman; therefore, ultimately you’re responsible for this predicament; therefore, it’s not my problem, it’s your problem.”</p>
+<p>Have you been there? Why doesn’t God do something? It’s his problem; he did this, he made this, he messed this thing up. Unprepared to face the responsibility that comes with our God-given freedom. What Adam and Eve did, they did knowingly, they did willfully, they did freely; they were not programmed to do it any more than you have been programmed to do one single thing you ever did when it comes to turning your back on God and denying his existence.</p>
+<p>Now, it’s a very personal question. You may even hear your own voice in Adam’s excuses, his attempts to shift the blame. You may actually come to recognize that your thinking is crooked the way that Adam’s thinking was crooked. Now, I said this to the university students; I’m not sure they liked it, because they’re all down there with size 12 brains. I was down in the context where human reason and intellectual capacity forms the basis of unbounded confidence, and there they sit, and I said to them, “Do you realize that your intellect is not a citadel that is unaffected by sin? Do you realize that you can’t think properly?” Well, I ran away early so I could come here; I don’t know what they made of it.</p>
+<p>But you see, Adam’s not thinking properly, is he? His rebellion has affected his thinking. No sensible person would assume that they could hide from God behind a tree. How silly is that?</p>
+<p>“Where are you?”</p>
+<p>“Oh, you didn’t know? You don’t see me over here? I’m here.”</p>
+<p>“Don’t be crazy, Adam. You think you can hide from me behind a tree?”</p>
+<p>But think about it: you think you can hide from God, many of you, don’t you? You don’t think he sees you there in that corner office. You don’t think he sees you in your girlfriend’s apartment. You don’t think he sees you in those places, but he sees you. And the ultimate seeing that he does is not the significance of your geographical or physical locality but is the seeing into your soul and where you are in relationship to the pursuing love of God.  </p>
+<p>So the thinking of men and women is skewed, it is warped. Why is it that so many phenomenally intelligent people flat out resist the Bible? Why is it that we find ourselves saying again and again, “Why do people not understand or get this?” Because sin has affected the way in which they think! We tend to think that somehow or another, our ability to rationalize things, our ability to think things out, takes place, if you like, in some island that is unaffected by the moral impact of sin—and it isn’t the case.  So we have to ask God to forgive us our sins, because the sinful mind is hostile to God.</p>
+<h6>God is a God who is very interested in establishing a relationship with those whom he has made, even though those whom he has made have turned defiantly against him.</h6>
+<p>So with this we finish. The question “Where are you?” is a question which makes clear to the reader the fact that God is a God who chooses to reveal himself, not hide himself, and makes clear to the reader that God is a God who is very interested in establishing a relationship with those whom he has made, even though those whom he has made have turned defiantly against him.  </p>
+<p>Have you ever experienced unrequited love? Have you ever written letters or called someone, extending your love to them, expressing your devotion for them? I listened as a young girl talked to a friend on the phone—actually, one of our nieces—during the summertime. She got involved in this big conversation because her friend was on the receiving end of these great affirmations of devotion from one of her friends at university. A young man had called up and put his life on the line and said, “You know, I love you with a passion, and I want to spend the rest of my life with you.” And she’d called our niece to say, “How do I tell him to get lost?” My heart went out to him—I’ve never met him—I thought, “Oh, can you imagine what that must be like, to wait and hear that phone call coming back: ‘I know you’re a very nice boy, but I never want to see you again’?” Oh, he may never even mention her name, he may turn his back on her forever, he may spit on the ground every time he remembers her unrequited love: “If you don’t like me, then I don’t like you.”</p>
+<p>But God’s not like that. He is a seeking God, a saving God, a revealing God, a relationship-creating God, a God who speaks down the corridors of time to you and me tonight with an unusual, kind, personal question: “Where are you?”</p>
+<hr size="1"/>
+<p><a name="[1]">[1]</a> Romans 1:18 (NIV 1984).</p>
+<p><a name="[2]">[2]</a> Romans 1:19 (NIV 1984).</p>
+<p><a name="[3]">[3]</a> David Brooks, “The Bursting Point,” <i>New York Times</i>, September 4, 2005, <a href="https://www.nytimes.com/2005/09/04/opinion/the-bursting-point.html">https://www.nytimes.com/2005/09/04/opinion/the-bursting-point.html</a>.</p>
+<p><a name="[4]">[4]</a> Brooks, “The Bursting Point.”</p>
+<p><a name="[5]">[5]</a> See John 1:14.</p>
+<p><a name="[6]">[6]</a> Genesis 3:12 (paraphrased).</p>
+</div></section>
+</article>
+<div class="pn"><a href="paul-states-the-facts.html"><small>&larr; Previous (Sept. 25, 2005)</small>Paul States the Facts</a><a href="all-things-god-works.html"><small>Next (Oct. 2, 2005) &rarr;</small>“In All Things God Works…”</a></div>
+</main>
+<footer class="site"><div class="wrap">
+<div>Copyright Truth For Life. Used with Permission. www.truthforlife.org.</div>
+<div>All messages and transcripts are the work of Truth For Life. <a href="https://www.truthforlife.org/" rel="noopener">www.truthforlife.org</a> · <a href="https://www.truthforlife.org/about/policies/" rel="noopener">Truth For Life copyright policy</a></div>
+<div>This is a free, independent, non-commercial index and is not affiliated with or endorsed by Truth For Life. <a href="../remove.html" rel="nofollow">Request removal</a></div>
+</div></footer>
+</body>
+</html>
